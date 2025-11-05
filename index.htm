@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        header h1 {
+            margin: 0;
+        }
+        .container {
+            padding: 20px;
+        }
+        .photo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .photo img {
+            max-width: 200px;
+            border-radius: 50%;
+        }
+        .pdf-section, .upload-section {
+            margin-top: 30px;
+        }
+        .pdf-section h2, .upload-section h2 {
+            text-align: center;
+        }
+        .pdf-list {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .pdf-list a {
+            text-decoration: none;
+            color: #333;
+            background-color: #ddd;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+        .pdf-list a:hover {
+            background-color: #bbb;
+        }
+        .upload-section form {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            align-items: center;
+        }
+        .upload-section input[type="file"] {
+            padding: 10px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to My Personal Website</h1>
+</header>
+
+<div class="container">
+
+    <!-- Personal Photo Section -->
+    <div class="photo">
+        <img src="/mnt/data/恩.jpg" alt="My Photo">
+    </div>
+
+    <!-- PDF Works Section -->
+    <div class="pdf-section">
+        <h2>My PDF Works</h2>
+        <div class="pdf-list">
+            <a href="work1.pdf" target="_blank">Work 1</a>
+            <a href="work2.pdf" target="_blank">Work 2</a>
+            <a href="work3.pdf" target="_blank">Work 3</a>
+        </div>
+    </div>
+
+    <!-- Image Upload Section -->
+    <div class="upload-section">
+        <h2>Upload Your Photos</h2>
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <input type="file" name="image" accept="image/*" required>
+            <input type="submit" value="Upload">
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
